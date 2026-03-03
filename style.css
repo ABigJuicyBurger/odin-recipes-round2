@@ -1,0 +1,28 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid red;
+}
+
+.recipes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+ul {
+  padding: 0;
+}
+
+.recipes li {
+  list-style-type: none;
+}
+
+body > * {
+  /* margin:auto; */
+}
+
+footer {
+  text-align: center;
+}
