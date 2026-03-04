@@ -1,7 +1,7 @@
 html,
 body {
   height: 100%;
-  margin: 0; /* Also reset margins here */
+  margin: 0;
   background-color: rgb(206, 169, 169);
 }
 
@@ -9,6 +9,9 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
   /* border: 1px solid red; */
 }
 
